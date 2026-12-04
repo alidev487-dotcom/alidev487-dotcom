@@ -146,6 +146,9 @@
 
 <div align="center">
 
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alidev487-dotcom&theme=dracula" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alidev487-dotcom&theme=dracula" alt="Top languages" />
+
 <img src="https://streak-stats.demolab.com?user=alidev487-dotcom&hide_border=true&background=0D1117&stroke=C026FF&ring=C026FF&fire=C026FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C026FF&sideLabels=C026FF&dates=9CA3AF" alt="GitHub streak" />
 
 </div>
