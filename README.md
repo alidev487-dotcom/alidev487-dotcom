@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=3200&pause=900&color=C026FF&center=true&vCenter=true&width=720&height=50&lines=Hi%2C+I'm+Ali+Hani;AI+Full+Stack+Engineer;Building+Intelligent+Business+Software;Learning+Machine+Learning+in+Public" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=3200&pause=900&color=C026FF&center=true&vCenter=true&width=720&height=50&lines=Hi%2C+I'm+Ali+Hani;AI+Full+Stack+Engineer;Building+Intelligent+Business+Software" alt="Typing animation" />
 
 <h3>AI Full Stack Engineer · Python · FastAPI · Flutter · Firebase · Computer Vision</h3>
 
@@ -22,7 +22,6 @@
 - Built an **AI Face Recognition Attendance & Payroll System** with InsightFace, OpenCV, ONNX Runtime and FAISS
 - Ship cross-platform **Flutter + Firebase** apps with offline support and real-time sync
 - Studying **Bachelor of Software Engineering (Hons)** at **City University Malaysia**
-- Currently deepening my skills in **Machine Learning**, documented in [ai-ml-journey](https://github.com/alidev487-dotcom/ai-ml-journey)
 - Languages: **English · Urdu**
 
 ---
@@ -73,7 +72,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top" colspan="2">
       <h3>Foresta Sales Portal</h3>
       <p><img src="https://img.shields.io/badge/Cross--Platform%20Mobile-0D1117?style=flat-square&labelColor=C026FF" alt="Cross-Platform Mobile" /></p>
       <p>Flutter app for sales reps to manage quotations, deliveries, customers and commissions, with offline support and automated Android/iOS builds.</p>
@@ -82,12 +81,6 @@
         <img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=C026FF" alt="Firebase" />
         <img src="https://img.shields.io/badge/Codemagic-0D1117?style=flat-square&logo=codemagic&logoColor=C026FF" alt="Codemagic" />
       </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AI/ML Journey</h3>
-      <p><img src="https://img.shields.io/badge/Learning%20in%20Public-0D1117?style=flat-square&labelColor=C026FF" alt="Learning in Public" /></p>
-      <p>My 3-year roadmap from Python to Machine Learning, Deep Learning, RAG and AI Agents, with daily notes and project code.</p>
-      <p><a href="https://github.com/alidev487-dotcom/ai-ml-journey"><img src="https://img.shields.io/badge/View%20Repo-0D1117?style=flat-square&logo=github&logoColor=C026FF" alt="View repo" /></a></p>
     </td>
   </tr>
 </table>
